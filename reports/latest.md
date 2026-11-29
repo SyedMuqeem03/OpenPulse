@@ -1,6 +1,6 @@
 # OpenPulse Daily Intelligence Report
 
-Date: 2026-11-28
+Date: 2026-11-29
 
 ## Summary
 
