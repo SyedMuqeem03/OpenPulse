@@ -1,16 +1,16 @@
 {
-  "commit_message": "feat: add 2 release updates, 2161 updated records to daily intelligence",
+  "commit_message": "feat: add 1 release updates, 2162 updated records to daily intelligence",
   "duplicates_removed": 0,
   "failed_collector_names": [],
   "failed_collectors": 0,
-  "new_devops": 2,
+  "new_devops": 1,
   "new_security": 0,
   "new_status": 1,
-  "new_total": 3,
+  "new_total": 2,
   "should_commit": true,
   "successful_collectors": 5,
-  "updated_devops": 28,
+  "updated_devops": 29,
   "updated_security": 2132,
   "updated_status": 1,
-  "updated_total": 2161
+  "updated_total": 2162
 }
