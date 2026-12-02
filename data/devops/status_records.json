@@ -33,12 +33,12 @@
   },
   {
     "category": "devops",
-    "collected_at": "2026-12-01T05:27:08.170599+00:00",
+    "collected_at": "2026-12-02T01:02:01.965750+00:00",
     "created_at": "2026-11-10T01:53:58.905Z",
     "first_seen_at": "2026-11-11T11:42:47.514994+00:00",
     "id": "cloudflare:0ocqieaifg7h",
     "impact": "minor",
-    "last_updated_at": "2026-12-01T05:27:08.206805+00:00",
+    "last_updated_at": "2026-12-02T01:02:02.003693+00:00",
     "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
     "provider": "cloudflare",
     "resolved_at": null,
@@ -46,6 +46,22 @@
     "source_url": "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h",
     "status": "identified",
     "updated_at": "2026-11-11T05:05:06.331Z"
+  },
+  {
+    "category": "devops",
+    "collected_at": "2026-12-02T01:02:01.965750+00:00",
+    "created_at": "2026-12-01T23:54:28.540Z",
+    "first_seen_at": "2026-12-02T01:02:02.003693+00:00",
+    "id": "cloudflare:0s1hpgsin7u8",
+    "impact": "major",
+    "last_updated_at": "2026-12-02T01:02:02.003693+00:00",
+    "name": "Elevated errors for R2 uploads in Eastern North America",
+    "provider": "cloudflare",
+    "resolved_at": null,
+    "source": "STATUS_API",
+    "source_url": "https://www.cloudflarestatus.com/incidents/0s1hpgsin7u8",
+    "status": "investigating",
+    "updated_at": "2026-12-01T23:54:47.567Z"
   },
   {
     "category": "devops",

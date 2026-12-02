@@ -1,14 +1,14 @@
 # OpenPulse Daily Intelligence Report
 
-Date: 2026-12-01
+Date: 2026-12-02
 
 ## Summary
 
-- New security records: 2
-- Updated security records: 2130
-- New DevOps records: 0
-- Updated DevOps records: 30
-- New status records: 0
+- New security records: 0
+- Updated security records: 2132
+- New DevOps records: 2
+- Updated DevOps records: 28
+- New status records: 1
 - Updated status records: 1
 
 ## Critical Security Findings
@@ -94,18 +94,18 @@ Date: 2026-12-01
 
 - Provider: cloudflare
   Status: investigating
-  Name: Replicate Issue
-  Source: https://www.cloudflarestatus.com/incidents/1na2mbfshgdh
+  Name: Elevated errors for R2 uploads in Eastern North America
+  Source: https://www.cloudflarestatus.com/incidents/0s1hpgsin7u8
 
 - Provider: cloudflare
   Status: investigating
-  Name: Email Delivery Delays
-  Source: https://www.cloudflarestatus.com/incidents/27xnfvjy0n6j
+  Name: Replicate Issue
+  Source: https://www.cloudflarestatus.com/incidents/1na2mbfshgdh
 
 ## Collection Summary
 
 - Successful collectors: 5
 - Failed collectors: 0
 - Duplicates removed: 0
-- New records stored: 2
+- New records stored: 3
 - Updated records stored: 2161
