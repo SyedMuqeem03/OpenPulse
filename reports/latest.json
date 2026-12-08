@@ -1,16 +1,16 @@
 {
-  "commit_message": "chore: refresh daily intelligence",
+  "commit_message": "feat: add 7 release updates, 2161 updated records to daily intelligence",
   "duplicates_removed": 0,
   "failed_collector_names": [],
   "failed_collectors": 0,
-  "new_devops": 0,
+  "new_devops": 7,
   "new_security": 0,
-  "new_status": 0,
-  "new_total": 0,
+  "new_status": 1,
+  "new_total": 8,
   "should_commit": true,
   "successful_collectors": 5,
-  "updated_devops": 30,
+  "updated_devops": 23,
   "updated_security": 2137,
   "updated_status": 1,
-  "updated_total": 2168
+  "updated_total": 2161
 }
