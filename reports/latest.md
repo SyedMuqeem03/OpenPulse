@@ -1,10 +1,10 @@
 # OpenPulse Daily Intelligence Report
 
-Date: 2026-12-07
+Date: 2026-12-08
 
 ## Summary
 
-- New security records: 0
+- New security records: 1
 - Updated security records: 2136
 - New DevOps records: 0
 - Updated DevOps records: 30
@@ -107,5 +107,5 @@ Date: 2026-12-07
 - Successful collectors: 5
 - Failed collectors: 0
 - Duplicates removed: 0
-- New records stored: 0
+- New records stored: 1
 - Updated records stored: 2167
