@@ -4,8 +4,8 @@ Date: 2026-12-18
 
 ## Summary
 
-- New security records: 0
-- Updated security records: 2181
+- New security records: 10
+- Updated security records: 2179
 - New DevOps records: 0
 - Updated DevOps records: 30
 - New status records: 0
@@ -107,5 +107,5 @@ Date: 2026-12-18
 - Successful collectors: 5
 - Failed collectors: 0
 - Duplicates removed: 0
-- New records stored: 0
-- Updated records stored: 2213
+- New records stored: 10
+- Updated records stored: 2211
