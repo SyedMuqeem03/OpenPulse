@@ -33,12 +33,12 @@
   },
   {
     "category": "devops",
-    "collected_at": "2026-12-21T06:47:41.826373+00:00",
+    "collected_at": "2026-12-21T16:33:27.787081+00:00",
     "created_at": "2026-11-10T01:53:58.905Z",
     "first_seen_at": "2026-11-11T11:42:47.514994+00:00",
     "id": "cloudflare:0ocqieaifg7h",
     "impact": "minor",
-    "last_updated_at": "2026-12-21T06:47:41.857075+00:00",
+    "last_updated_at": "2026-12-21T16:33:27.839108+00:00",
     "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
     "provider": "cloudflare",
     "resolved_at": null,
@@ -174,6 +174,22 @@
     "source_url": "https://www.cloudflarestatus.com/incidents/9zxr2bkqoct7",
     "status": "monitoring",
     "updated_at": "2026-11-12T22:40:03.086Z"
+  },
+  {
+    "category": "devops",
+    "collected_at": "2026-12-21T16:33:27.787081+00:00",
+    "created_at": "2026-12-21T14:27:17.124Z",
+    "first_seen_at": "2026-12-21T16:33:27.839108+00:00",
+    "id": "cloudflare:afbqfnpw4xve",
+    "impact": "minor",
+    "last_updated_at": "2026-12-21T16:33:27.839108+00:00",
+    "name": "Increased HTTP Errors in Amsterdam",
+    "provider": "cloudflare",
+    "resolved_at": null,
+    "source": "STATUS_API",
+    "source_url": "https://www.cloudflarestatus.com/incidents/afbqfnpw4xve",
+    "status": "monitoring",
+    "updated_at": "2026-12-21T14:43:32.942Z"
   },
   {
     "category": "devops",
@@ -401,19 +417,19 @@
   },
   {
     "category": "devops",
-    "collected_at": "2026-12-21T06:47:41.826373+00:00",
+    "collected_at": "2026-12-21T16:33:27.787081+00:00",
     "created_at": "2026-12-18T07:25:49.797Z",
     "first_seen_at": "2026-12-18T13:35:42.547468+00:00",
     "id": "cloudflare:qknwl1v68721",
     "impact": "minor",
-    "last_updated_at": "2026-12-21T06:47:41.857075+00:00",
+    "last_updated_at": "2026-12-21T16:33:27.839108+00:00",
     "name": "Incorrect geo location for some Cloudflare WARP users",
     "provider": "cloudflare",
     "resolved_at": null,
     "source": "STATUS_API",
     "source_url": "https://www.cloudflarestatus.com/incidents/qknwl1v68721",
     "status": "investigating",
-    "updated_at": "2026-12-18T07:26:16.371Z"
+    "updated_at": "2026-12-21T15:35:44.060Z"
   },
   {
     "category": "devops",
