@@ -6,9 +6,9 @@ Date: 2026-12-23
 
 - New security records: 0
 - Updated security records: 2191
-- New DevOps records: 1
-- Updated DevOps records: 29
-- New status records: 0
+- New DevOps records: 0
+- Updated DevOps records: 30
+- New status records: 1
 - Updated status records: 2
 
 ## Critical Security Findings
@@ -108,4 +108,4 @@ Date: 2026-12-23
 - Failed collectors: 0
 - Duplicates removed: 0
 - New records stored: 1
-- Updated records stored: 2222
+- Updated records stored: 2223
