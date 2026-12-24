@@ -1,16 +1,16 @@
 {
-  "commit_message": "feat: add 4 vulnerabilities, 2223 updated records to daily intelligence",
+  "commit_message": "chore: refresh daily intelligence",
   "duplicates_removed": 0,
   "failed_collector_names": [],
   "failed_collectors": 0,
   "new_devops": 0,
-  "new_security": 4,
+  "new_security": 0,
   "new_status": 0,
-  "new_total": 4,
+  "new_total": 0,
   "should_commit": true,
   "successful_collectors": 5,
   "updated_devops": 30,
-  "updated_security": 2191,
+  "updated_security": 2195,
   "updated_status": 2,
-  "updated_total": 2223
+  "updated_total": 2227
 }
