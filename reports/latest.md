@@ -8,7 +8,7 @@ Date: 2026-12-30
 - Updated security records: 2202
 - New DevOps records: 0
 - Updated DevOps records: 30
-- New status records: 0
+- New status records: 1
 - Updated status records: 2
 
 ## Critical Security Findings
@@ -83,6 +83,11 @@ Date: 2026-12-30
   Source: https://www.cloudflarestatus.com/incidents/00dp7cliyqqt
 
 - Provider: cloudflare
+  Status: investigating
+  Name: Network Interconnect issues in Phoenix
+  Source: https://www.cloudflarestatus.com/incidents/0cff0oosv7m5
+
+- Provider: cloudflare
   Status: identified
   Name: Cloudflare Access Issue
   Source: https://www.cloudflarestatus.com/incidents/0jozucwnpzy0
@@ -97,15 +102,10 @@ Date: 2026-12-30
   Name: Elevated errors for R2 uploads in Eastern North America
   Source: https://www.cloudflarestatus.com/incidents/0s1hpgsin7u8
 
-- Provider: cloudflare
-  Status: investigating
-  Name: Replicate Issue
-  Source: https://www.cloudflarestatus.com/incidents/1na2mbfshgdh
-
 ## Collection Summary
 
 - Successful collectors: 5
 - Failed collectors: 0
 - Duplicates removed: 0
-- New records stored: 0
+- New records stored: 1
 - Updated records stored: 2234
