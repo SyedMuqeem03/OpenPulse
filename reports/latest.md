@@ -5,7 +5,7 @@ Date: 2027-01-02
 ## Summary
 
 - New security records: 0
-- Updated security records: 2211
+- Updated security records: 2011
 - New DevOps records: 0
 - Updated DevOps records: 30
 - New status records: 0
@@ -104,8 +104,8 @@ Date: 2027-01-02
 
 ## Collection Summary
 
-- Successful collectors: 5
-- Failed collectors: 0
+- Successful collectors: 4
+- Failed collectors: 1
 - Duplicates removed: 0
 - New records stored: 0
-- Updated records stored: 2242
+- Updated records stored: 2042
